@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Adviser App</string>
+    <string name="find_beer">Find Beer</string>
+
+
+    <string-array name="beer_colors">
+        <item>light</item>
+        <item>amber</item>
+        <item>brown</item>
+        <item>dark</item>
+    </string-array>
+
+
+    <string-array name="pet_categories">
+        <item>Pastores</item>
+        <item>Pinscher</item>
+    </string-array>
+</resources>
